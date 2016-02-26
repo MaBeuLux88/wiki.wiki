@@ -14,10 +14,10 @@ For the firmware :
 - umount the USB.
 
 During the installation of Debian : 
-When asked for the firmwares : Ctrl + Alt + F2.
-Stick the USB in.
-dmesg to get the /dev/sdX.
-mkdir /lib/firmware
-mount /dev/sdX /lib/firmware
-Ctrl + Alt + F5 ==> Back to the installation GUI.
-=> Search for them and it should find them now !
+- When asked for the firmwares : Ctrl + Alt + F2.
+- Stick the USB in.
+- dmesg to get the /dev/sdX.
+- mkdir /lib/firmware
+- mount /dev/sdX /lib/firmware
+- Ctrl + Alt + F5 ==> Back to the installation GUI.
+- Search for them and it should find them now !
